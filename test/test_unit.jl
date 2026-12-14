@@ -441,6 +441,8 @@ end
 @testitem "Jacobian" setup=[Setup] begin
     using LinearAlgebra: eigvals
     using DoubleFloats: Double64
+    # Needed for `eigvals` of `Double64` matrices with DoubleFloats.jl v2
+    using GenericLinearAlgebra: GenericLinearAlgebra
     trixi_include(@__MODULE__, joinpath(EXAMPLES_DIR_ADVECTION, "linear_advection.jl"),
                   tspan = (0.0, 0.01))
     J = @test_nowarn jacobian_fd(semi)
