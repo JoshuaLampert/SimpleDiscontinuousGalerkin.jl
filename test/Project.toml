@@ -2,6 +2,7 @@
 Aqua = "4c88cf16-eb10-579e-8560-4a9242c79595"
 DoubleFloats = "497a8b3b-efae-58df-a0af-a86822472b78"
 ExplicitImports = "7d51a73a-1435-4ff3-83d9-f097790105c7"
+GenericLinearAlgebra = "14197337-ba66-59df-a3e3-ca00e7dcff7a"
 LinearAlgebra = "37e2e46d-f89d-539d-b4ee-838fcccc9c8e"
 OrdinaryDiffEqLowStorageRK = "b0944070-b475-4768-8dec-fb6eb410534d"
 OrdinaryDiffEqSSPRK = "669c94d9-1f4b-4b64-b377-1aa079aa2388"
@@ -15,8 +16,9 @@ TrixiTest = "0a316866-cbd0-4425-8bcb-08103b2c1f26"
 
 [compat]
 Aqua = "0.8.9"
-DoubleFloats = "1.4"
+DoubleFloats = "1.4, 2.0"
 ExplicitImports = "1.15"
+GenericLinearAlgebra = "0.4"
 LinearAlgebra = "1"
 OrdinaryDiffEqLowStorageRK = "2, 3"
 OrdinaryDiffEqSSPRK = "2"
